@@ -1,0 +1,14 @@
+{
+  "addons": [
+    {
+      "name": "Local Sync JSON",
+      "type": "lyrics",
+      "version": "1.0.0",
+      "author": "Buzzie3",
+      "description": "Attach an existing ivLyrics Sync JSON to local tracks (e.g. uncensored/original versions replacing censored or edited Spotify tracks) via LRCLIB.",
+      "preview": "https://raw.githubusercontent.com/Buzzie3/Local-Sync-JSON/main/preview.png",
+      "downloadUrl": "https://raw.githubusercontent.com/Buzzie3/Local-Sync-JSON/main/Addon_Lyrics_LocalSyncJson.js",
+      "minAppVersion": "7.2.0"
+    }
+  ]
+}
